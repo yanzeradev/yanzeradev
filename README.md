@@ -1,36 +1,51 @@
 # 👋 Olá! Me chamo **Yankarlos Dias e Santos**
 
+**Bacharel em Ciência da Computação | Engenheiro de IA & Visão Computacional**
 
-Sou estudante de Ciência da Computação na UFCAT, com uma paixão intensa por **Visão Computacional** e **Inteligência Artificial**. Meu foco principal é criar soluções inovadoras que utilizem processamento de imagens para resolver problemas do mundo real. Com ampla experiência em Python, aproveito o poder de suas bibliotecas de manipulação de imagens para desenvolvimento de projetos dinâmicos. Além disso, possuo habilidades em várias outras linguagens e tecnologias:
-
-- **Python, Java, C/C++, HTML, CSS, PHP, MySQL, ReactJS, JavaScript**
-
-💻 Estou constantemente aprendendo e experimentando novas tecnologias para expandir meu conjunto de habilidades e elevar a qualidade dos meus projetos.
-
-👨‍💻 **O que você encontrará por aqui:**
-- Projetos voltados para visão computacional e machine learning
-- Soluções que combinam eficiência e inovação
-- Uma mentalidade sempre aberta para colaborações e novos desafios
-
-🔍 Fique à vontade para explorar meus projetos, ideias e contribuições. Feedbacks, colaborações e novas conexões são sempre bem-vindos!
+Sou graduado pela Universidade Federal de Catalão (UFCAT), com foco em transformar pesquisas de ponta em soluções de software escaláveis e prontas para produção. Minha expertise está no desenvolvimento de pipelines de **Visão Computacional** e **Inteligência Artificial**, integrando modelos de Deep Learning a arquiteturas Full-Stack modernas.
 
 ---
 
+### 🚀 Projeto em Destaque: [SenseVision](link-para-o-repositorio)
+Desenvolvi um ecossistema completo para monitoramento inteligente, contagem e rastreamento de pessoas em tempo real.
+- **IA:** YOLOv8 (Detecção) + BoT-SORT (Tracking) + OSNet (Re-ID para redução de ID Switches).
+- **Stack:** Backend em FastAPI, Frontend em React e Otimização via TensorRT (GPU).
+- **Engenharia:** Totalmente conteinerizado com Docker.
 
-## 🛠️ Habilidades
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+### 🛠️ Hard Skills
 
+**Inteligência Artificial & Visão Computacional**
+- Detecção e Rastreamento (YOLO, BoT-SORT, ByteTrack)
+- Re-identificação de Objetos (OSNet)
+- Otimização de Modelos (TensorRT, OpenCV)
+- Processamento Digital de Imagens
 
-### Contato
+**Desenvolvimento Backend & Frontend**
+- Python (FastAPI, Flask) | Java | C/C++
+- ReactJS | JavaScript (ES6+) | HTML5 & CSS3
+- Bancos de Dados: MySQL | PostgreSQL
 
-[![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:yanzeratech@outlook.com)
-[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=5564984335934&text=Ol%C3%A1%20Yankarlos%20vi%20seu%20perfil%20no%20github!)
+**DevOps & Ferramentas**
+- Docker & Docker Compose
+- Git / GitHub (Versionamento e CI/CD básico)
+- Linux (Ambientes de Servidor e Edge)
+
+---
+
+### 📊 Estatísticas
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=yanzeradev&show_icons=true&theme=radical)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=yanzeradev&layout=compact&theme=radical)
+
+---
+
+### 📫 Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yanzeradev)
+[![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:yanzeradev@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=5564984335934&text=Ol%C3%A1%20Yankarlos%20vi%20seu%20GitHub!)
+
+---
+
+"Transformando pixels em dados e dados em decisões."
