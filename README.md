@@ -6,7 +6,7 @@ Sou graduado pela Universidade Federal de Catalão (UFCAT), com foco em transfor
 
 ---
 
-### 🚀 Projeto em Destaque: [SenseVision](link-para-o-repositorio)
+### 🚀 Projeto em Destaque: [SenseVision](https://github.com/yanzeradev/SenseOpen)
 Desenvolvi um ecossistema completo para monitoramento inteligente, contagem e rastreamento de pessoas em tempo real.
 - **IA:** YOLOv8 (Detecção) + BoT-SORT (Tracking) + OSNet (Re-ID para redução de ID Switches).
 - **Stack:** Backend em FastAPI, Frontend em React e Otimização via TensorRT (GPU).
