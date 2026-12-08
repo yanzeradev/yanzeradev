@@ -4,7 +4,7 @@ Bacharel em Ciência da Computação pela Universidade Federal de Catalão (UFCA
 
 ## Projetos
 
-### SenseVision / SenseClean — Visão computacional e análise de fluxo
+### SenseVision — Visão computacional e análise de fluxo
 Sistema de contagem e rastreamento de pessoas em tempo real, originado do meu PFC.
 - **IA:** detecção com YOLO, rastreamento com BoT-SORT, re-identificação com OSNet e treinamento com PyTorch.
 - **Aplicação:** backend em FastAPI, dashboard em React, streams RTSP com OpenCV e FFmpeg, aceleração em GPU com TensorRT.
