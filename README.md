@@ -5,8 +5,8 @@ Bacharel em Ciência da Computação pela Universidade Federal de Catalão (UFCA
 ## Projetos
 
 ### SenseVision / SenseClean — Visão computacional e análise de fluxo
-Sistema de contagem e rastreamento de pessoas em tempo real, originado do meu TCC e evoluído para processamento de múltiplos streams.
-- **IA:** detecção com YOLO (v8, 11 e 12), rastreamento com BoT-SORT, re-identificação com OSNet e treinamento com PyTorch.
+Sistema de contagem e rastreamento de pessoas em tempo real, originado do meu PFC.
+- **IA:** detecção com YOLO, rastreamento com BoT-SORT, re-identificação com OSNet e treinamento com PyTorch.
 - **Aplicação:** backend em FastAPI, dashboard em React, streams RTSP com OpenCV e FFmpeg, aceleração em GPU com TensorRT.
 - **Infraestrutura:** Docker.
 
@@ -24,7 +24,7 @@ Desenvolvimento frontend de uma ferramenta web para simulação matemática e an
 ## Tecnologias
 
 - **IA e visão computacional:** YOLO, BoT-SORT, OSNet, PyTorch, TensorRT, OpenCV
-- **Agentes e automação:** n8n, Ollama
+- **Agentes e automação:** n8n, Evolution API
 - **Backend:** Python, Node.js
 - **Frontend:** React, Next.js, TypeScript, Tailwind CSS
 - **Dados:** PostgreSQL, MySQL, SQLite, Cloudflare D1 e R2
