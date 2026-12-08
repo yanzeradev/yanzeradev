@@ -1,51 +1,36 @@
-# 👋 Olá! Me chamo **Yankarlos Dias e Santos**
+# Yankarlos Dias e Santos
 
-**Bacharel em Ciência da Computação | Engenheiro de IA & Visão Computacional**
+Bacharel em Ciência da Computação pela Universidade Federal de Catalão (UFCAT). Atuo com visão computacional, automação com IA e desenvolvimento full-stack, com foco em soluções prontas para produção.
 
-Sou graduado pela Universidade Federal de Catalão (UFCAT), com foco em transformar pesquisas de ponta em soluções de software escaláveis e prontas para produção. Minha expertise está no desenvolvimento de pipelines de **Visão Computacional** e **Inteligência Artificial**, integrando modelos de Deep Learning a arquiteturas Full-Stack modernas.
+## Projetos
 
----
+### SenseVision / SenseClean — Visão computacional e análise de fluxo
+Sistema de contagem e rastreamento de pessoas em tempo real, originado do meu TCC e evoluído para processamento de múltiplos streams.
+- **IA:** detecção com YOLO (v8, 11 e 12), rastreamento com BoT-SORT, re-identificação com OSNet e treinamento com PyTorch.
+- **Aplicação:** backend em FastAPI, dashboard em React, streams RTSP com OpenCV e FFmpeg, aceleração em GPU com TensorRT.
+- **Infraestrutura:** Docker.
 
-### 🚀 Projeto em Destaque: [SenseVision](https://github.com/yanzeradev/SenseOpen)
-Desenvolvi um ecossistema completo para monitoramento inteligente, contagem e rastreamento de pessoas em tempo real.
-- **IA:** YOLOv8 (Detecção) + BoT-SORT (Tracking) + OSNet (Re-ID para redução de ID Switches).
-- **Stack:** Backend em FastAPI, Frontend em React e Otimização via TensorRT (GPU).
-- **Engenharia:** Totalmente conteinerizado com Docker.
+### ClickConvites — SaaS de convites digitais interativos
+Plataforma web para criação e personalização de convites digitais, com entrega automatizada.
+- **Stack:** Next.js, React, TypeScript e Tailwind CSS.
+- **Infraestrutura e automação:** Cloudflare (Workers, D1, R2), n8n e Evolution API.
+- [clickconvites.com.br](https://clickconvites.com.br)
 
----
+### CoretecTools — Iniciação científica (UFCAT)
+Desenvolvimento frontend de uma ferramenta web para simulação matemática e análise estrutural 2D, com canvas interativo de modelagem.
+- **Stack:** React e React Flow.
+- [coretectools.com.br](https://www.coretectools.com.br/)
 
-### 🛠️ Hard Skills
+## Tecnologias
 
-**Inteligência Artificial & Visão Computacional**
-- Detecção e Rastreamento (YOLO, BoT-SORT, ByteTrack)
-- Re-identificação de Objetos (OSNet)
-- Otimização de Modelos (TensorRT, OpenCV)
-- Processamento Digital de Imagens
+- **IA e visão computacional:** YOLO, BoT-SORT, OSNet, PyTorch, TensorRT, OpenCV
+- **Agentes e automação:** n8n, Ollama
+- **Backend:** Python, Node.js
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Dados:** PostgreSQL, MySQL, SQLite, Cloudflare D1 e R2
+- **Infraestrutura:** Docker, Nginx, Linux, Cloudflare Workers, Git
 
-**Desenvolvimento Backend & Frontend**
-- Python (FastAPI, Flask) | Java | C/C++
-- ReactJS | JavaScript (ES6+) | HTML5 & CSS3
-- Bancos de Dados: MySQL | PostgreSQL
+## Contato
 
-**DevOps & Ferramentas**
-- Docker & Docker Compose
-- Git / GitHub (Versionamento e CI/CD básico)
-- Linux (Ambientes de Servidor e Edge)
-
----
-
-### 📊 Estatísticas
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=yanzeradev&show_icons=true&theme=radical)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=yanzeradev&layout=compact&theme=radical)
-
----
-
-### 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yanzeradev)
-[![Outlook](https://img.shields.io/badge/-Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:yanzeradev@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=5564984335934&text=Ol%C3%A1%20Yankarlos%20vi%20seu%20GitHub!)
-
----
-
-"Transformando pixels em dados e dados em decisões."
+- LinkedIn: https://www.linkedin.com/in/yanzeradev/
+- E-mail: yankarlos.solraknay@hotmail.com
